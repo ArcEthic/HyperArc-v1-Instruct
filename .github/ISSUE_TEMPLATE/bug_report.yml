@@ -1,0 +1,19 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Full traceback (remove tokens and private data)
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: GPU, PyTorch and Python versions
