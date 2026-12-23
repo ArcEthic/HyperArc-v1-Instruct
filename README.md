@@ -49,7 +49,7 @@ hyperarc train --config configs/full_data.env   # plus corpus.txt and preference
 ## Data format
 `data/train.jsonl`, one object per line:
 ```json
-{"user":"What does a keyword argument improve? [topic: Python Functions]","assistant":"It identifies a parameter by name, making calls clearer and allowing arguments to be supplied in a different order."}
+{"user": "What does a keyword argument improve? [topic: Python Functions]", "assistant": "It identifies a parameter by name, making calls clearer and allowing arguments to be supplied in a different order."}
 ```
 Optional: `corpus.txt` (plain paragraphs) and `preferences.jsonl` (`prompt`, `chosen`, `rejected`). See the [data format guide](docs/data-format.md) and [`data/examples/`](data/examples).
 
