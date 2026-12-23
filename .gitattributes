@@ -1,0 +1,2 @@
+# The notebook verifies a source checksum, so line endings must stay LF.
+* text=auto eol=lf

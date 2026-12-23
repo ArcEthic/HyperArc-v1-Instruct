@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hyperarc-v1"
+version = "1.0.0"
+description = "From-scratch instruction-model trainer with evaluation, release gate and export."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "ArcEthic", email = "arcethic.official@gmail.com" }]
+dependencies = ["torch>=2.2", "tokenizers>=0.15"]
+
+[project.optional-dependencies]
+notebook = ["ipython", "ipywidgets", "matplotlib"]
+hf = ["datasets"]
+serve = ["fastapi>=0.110", "uvicorn>=0.27", "safetensors>=0.4"]
+all = ["hyperarc-v1[notebook,hf,serve]"]
+
+[project.scripts]
+hyperarc = "hyperarc.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ArcEthic/HyperArc-v1-Instruct"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["hyperarc"]
+
+[tool.setuptools.package-data]
+hyperarc = ["pipeline/*/*.py"]

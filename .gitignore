@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Data and training outputs
+data/*
+!data/README.md
+!data/examples/
+runs/
+hyperarc_v1_runs/
+*.pt
+*.pt.bak
+*.safetensors
+*.zip
+*.bad_lines.jsonl

@@ -1,0 +1,9 @@
+torch>=2.2
+tokenizers>=0.15
+ipython
+ipywidgets
+matplotlib
+datasets
+fastapi>=0.110
+uvicorn>=0.27
+safetensors>=0.4

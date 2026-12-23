@@ -1,0 +1,7 @@
+.git
+runs
+hyperarc_v1_runs
+data
+*.pt
+*.zip
+.env
